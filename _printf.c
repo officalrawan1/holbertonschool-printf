@@ -26,6 +26,8 @@ int _printf(const char *format, ...)
 			write(1, &format[i], 1);
 			count++;
 		}
+		else if (format[i + 1] == '\0')
+			break;
 		else if (format[i + 1] == 'c')
 		{
 			c = va_arg(args, int);
