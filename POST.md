@@ -54,7 +54,7 @@ In systems programming, every recommendation must be validated against language 
 
 
 
-LAMIYA ALQAEEL article Evaluating AI as a C Code Reviewer: Variadic Arguments, Format Parsing, and Unbuffered System Calls in _printf
+LAMIYA ALAQAEEL article Evaluating AI as a C Code Reviewer: Variadic Arguments, Format Parsing, and Unbuffered System Calls in _printf
 
 As part of our Holberton School _printf project, I evaluated how effectively AI can review low-level C code while respecting strict programming constraints.
 
